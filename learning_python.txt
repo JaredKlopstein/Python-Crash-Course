@@ -1,0 +1,10 @@
+In Python you can write cool programs
+In Python you can make fun stuff
+In Python you can count things
+In Python you can create variables
+In Python you can create classes to model real life things
+In Python you can use lists
+In Python you can have fun
+In Python you can get frustrated
+In Python you can use libraries to do things
+In Python you can create useful programs for others to use
